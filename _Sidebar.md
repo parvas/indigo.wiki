@@ -1,3 +1,3 @@
 # Auth
-**GET /account**
+[GET /account](http://contra.gr)
 ### POST /accounts
