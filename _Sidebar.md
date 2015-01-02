@@ -7,3 +7,4 @@
 # Teams
 
 # Annotations
+**[DELETE /annotations/:id/accounts/:email](http://contra.gr)**
