@@ -1,2 +1,3 @@
 # Auth
-  Get
+### GET /account
+### POST /accounts
